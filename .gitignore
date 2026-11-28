@@ -1,0 +1,48 @@
+# Secrets: Kafka credentials & certificates
+.env
+.env.*
+!.env.example
+**/kafka_utils/config.yaml
+**/kafka_utils/config_*.yaml
+*.pem
+*.p12
+*.jks
+*.key
+*truststore*
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+F5-TTS/ckpts/*/
+F5-TTS/src/f5_tts/ckpts/
+F5-TTS/data/
+
+# Outputs
+F5-TTS/src/f5_tts/test_outputs/
+F5-TTS/src/f5_tts/results/
+input/
+output/
+outputs/
+*.xlsx
+
+# External repos pulled by scripts
+whisper-custom/
+charp/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter / IDE / OS
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+*.log

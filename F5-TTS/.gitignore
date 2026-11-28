@@ -1,0 +1,13 @@
+# Ignore model checkpoints
+ckpts/*.pt
+ckpts/*.safetensors
+
+# Ignore Python bytecode
+*.pyc
+__pycache__/
+
+#ignore logs
+*.log
+
+#ignore ipynb checkpoints
+*.ipynb_checkpoints/
